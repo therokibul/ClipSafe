@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="keyboard_bg">#141218</color>
+    <color name="keyboard_header_bg">#1D1B20</color>
+    <color name="item_bg">#2B2930</color>
+    <color name="item_stroke">#49454F</color>
+    <color name="text_primary">#E6E1E5</color>
+    <color name="text_secondary">#CAC4D0</color>
+    <color name="ic_tint">#E6E1E5</color>
+</resources>
